@@ -15,6 +15,7 @@
 - [QR 체크인](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/QR-%EC%B2%B4%ED%81%AC%EC%9D%B8)
 - [다크모드](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
 - [프로필 변경](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD)
+- [느낀점](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/FrontEnd---%EB%8A%90%EB%82%80%EC%A0%90)
 
 ## 📌 Backend
 - [적용 기술](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0)
@@ -22,6 +23,7 @@
 - [회원 찾기 및 DID 찾기](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90-%EC%B0%BE%EA%B8%B0-%EB%B0%8F-DID-%EC%B0%BE%EA%B8%B0)
 - [출입 여부 등록](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%B6%9C%EC%9E%85-%EC%97%AC%EB%B6%80-%EB%93%B1%EB%A1%9D)
 - [출입 여부 조회](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%B6%9C%EC%9E%85-%EC%97%AC%EB%B6%80-%EC%A1%B0%ED%9A%8C)
+- [느낀점](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/BackEnd---%EB%8A%90%EB%82%80%EC%A0%90)
 
 ## 📌 BlockChain Network
 - [구현 방식 및 진행 결과](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---%EA%B5%AC%ED%98%84-%EB%B0%A9%EC%8B%9D-%EB%B0%8F-%EC%A7%84%ED%96%89-%EA%B2%B0%EA%B3%BC)
@@ -30,3 +32,5 @@
 - [Transaction 발생 및 조회 Flow](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Transaction-%EB%B0%9C%EC%83%9D-%EB%B0%8F-%EC%A1%B0%ED%9A%8C-Flow)
 - [Shell Script Flow](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Shell-Script-Flow)
 - [Docker 내부 Python 파일 Update Flow](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Docker-%EB%82%B4%EB%B6%80-Python-%ED%8C%8C%EC%9D%BC-Update-Flow)
+- [느낀점](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain---%EB%8A%90%EB%82%80%EC%A0%90)
+
