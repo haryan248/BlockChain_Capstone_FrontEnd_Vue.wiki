@@ -1,6 +1,6 @@
 ## 📌연구 요약
 - [Why BlockChain?](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%97%B0%EA%B5%AC-%EC%9A%94%EC%95%BD)
-- [시장 현황](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
+- [시장 현황](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%8B%9C%EC%9E%A5-%ED%98%84%ED%99%A9-&-%EA%B8%B0%EC%88%A0-%ED%98%84%ED%99%A9)
 - [연구내용](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 
 
