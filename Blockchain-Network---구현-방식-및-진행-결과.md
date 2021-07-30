@@ -1,4 +1,4 @@
-### ✔️ Blockchain Network - 구현 방식 및 진행 상황
+### ✔️ Blockchain Network - 구현 방식 및 진행 결과
 
 1. 구현 방식
 * 사용자 개인 Device가 아닌 Server에서 사용자의 DID를 팀의 Pool에 연결한 뒤 대신 발급하게끔 처리함. 이때 DID를 발급하는 방식은 Server에 Docker Container를 생성하여 컨테이너별로 진행함으로써 중앙화 문제 해결
