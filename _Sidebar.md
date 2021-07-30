@@ -21,9 +21,9 @@
 - [출입 여부 조회](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%B6%9C%EC%9E%85-%EC%97%AC%EB%B6%80-%EC%A1%B0%ED%9A%8C)
 
 ## 📌 BlockChain Network
-- [구현 방식 및 진행 결과]()
-- [구성 요소]()
-- [Master DID]()
-- [Transaction 발생 및 조회 Flow]()
-- [Shell Script Flow]()
-- [Docker 내부 Python 파일 Update Flow]()
+- [구현 방식 및 진행 결과](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---%EA%B5%AC%ED%98%84-%EB%B0%A9%EC%8B%9D-%EB%B0%8F-%EC%A7%84%ED%96%89-%EA%B2%B0%EA%B3%BC)
+- [구성 요소](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
+- [Master DID](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Master-DID)
+- [Transaction 발생 및 조회 Flow](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Transaction-%EB%B0%9C%EC%83%9D-%EB%B0%8F-%EC%A1%B0%ED%9A%8C-Flow)
+- [Shell Script Flow](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Shell-Script-Flow)
+- [Docker 내부 Python 파일 Update Flow](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/Blockchain-Network---Docker-%EB%82%B4%EB%B6%80-Python-%ED%8C%8C%EC%9D%BC-Update-Flow)
