@@ -4,5 +4,5 @@
 - [간편비밀번호 백업](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EA%B0%84%ED%8E%B8-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B0%B1%EC%97%85)
 - [출입 여부 확인](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%B6%9C%EC%9E%85-%EC%97%AC%EB%B6%80-%ED%99%95%EC%9D%B8)
 - [QR 체크인](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/QR-%EC%B2%B4%ED%81%AC%EC%9D%B8)
-- [다크모드]()
+- [다크모드](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
 - [프로필 변경]()
