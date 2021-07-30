@@ -1,7 +1,7 @@
 ## 📌주요 기능
 - [회원가입](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 - [회원찾기](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90-%EC%B0%BE%EA%B8%B0)
-- [간편비밀번호 백업]()
+- [간편비밀번호 백업](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EA%B0%84%ED%8E%B8-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B0%B1%EC%97%85)
 - [출입 여부 확인]()
 - [QR 체크인]()
 - [다크모드]()
