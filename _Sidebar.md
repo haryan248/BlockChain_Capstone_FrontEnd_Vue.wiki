@@ -1,5 +1,5 @@
 ## 📌팀원 소개
-- [팀원 역할]()
+- [팀원 역할](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%8C%80%EC%9B%90-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
 
 ## 📌연구 요약
 - [Why BlockChain?](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%97%B0%EA%B5%AC-%EC%9A%94%EC%95%BD)
