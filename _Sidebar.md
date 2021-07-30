@@ -14,11 +14,11 @@
 - [프로필 변경](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD)
 
 ## 📌 Backend
-- [적용 기술]()
-- [회원 가입 GET, POST]()
-- [회원 찾기 및 DID 찾기]()
-- [출입 여부 등록]()
-- [출입 여부 조회]()
+- [적용 기술](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0)
+- [회원 가입 GET, POST](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-GET,-POST)
+- [회원 찾기 및 DID 찾기](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%ED%9A%8C%EC%9B%90-%EC%B0%BE%EA%B8%B0-%EB%B0%8F-DID-%EC%B0%BE%EA%B8%B0)
+- [출입 여부 등록](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%B6%9C%EC%9E%85-%EC%97%AC%EB%B6%80-%EB%93%B1%EB%A1%9D)
+- [출입 여부 조회](https://github.com/haryan248/BlockChain_Capstone_FrontEnd_Vue/wiki/%EC%B6%9C%EC%9E%85-%EC%97%AC%EB%B6%80-%EC%A1%B0%ED%9A%8C)
 
 ## 📌 BlockChain Network
 - [구현 방식 및 진행 결과]()
